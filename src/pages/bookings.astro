@@ -1,0 +1,50 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Bookings | Rose.Trading" description="Book your free 30-minute 1:1 with Rose.">
+
+<Fragment slot="head">
+  <meta name="robots" content="noindex, nofollow" />
+</Fragment>
+
+  <!-- Main content -->
+  <section class="bookings-page">
+    <h1 class="bookings-title">Book Your Free 1:1</h1>
+    <p class="bookings-intro">
+      Welcome to Rose Trading! Pick any open slot below for a free 30-minute call with me. We'll talk through your trading,
+      your goals, and how to get the most out of the alerts. Once you book a slot, it's yours and disappears for everyone else.
+    </p>
+    <ul class="bookings-notes">
+      <li>A Google Meet link is included in your confirmation email.</li>
+      <li>Times are shown in your local time zone.</li>
+      <li>Can't make it? Use the link in your confirmation to cancel so someone else can grab the slot.</li>
+    </ul>
+    <div class="booking-frame">
+      <!-- Google Calendar Appointment Scheduling -->
+      <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ09LPik4YGL3pW3DSDlY15A2ZDUzTl6Y5PyYkI-oYQ_1BSR6K2ApHuzecJBrlB1Cx5lFRkOkDQt?gv=true" title="Book a free 1:1 with Rose" frameborder="0"></iframe>
+    </div>
+    <p class="disclaimer">I am not a financial advisor. Nothing shared on this call is financial advice. All content is for educational purposes only.</p>
+  </section>
+
+</Layout>
+
+
+<style>
+  .bookings-page { max-width: 820px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  .bookings-title {
+    font-family: 'Syne', sans-serif; font-weight: 800; font-size: 2.6rem; margin: 0 0 0.75rem;
+    background: linear-gradient(135deg, #998BFF, #5F5CFF);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; color: transparent;
+  }
+  .bookings-intro { color: #E0E0E0; line-height: 1.7; margin: 0 0 1rem; }
+  .bookings-notes { color: #A0A3B8; font-size: 0.9rem; line-height: 1.7; margin: 0 0 1.5rem; padding-left: 1.2rem; }
+  .booking-frame { background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid #1C1E2D; }
+  .booking-frame iframe { display: block; width: 100%; height: 720px; border: 0; }
+  .disclaimer { color: #6B6E85; font-size: 0.78rem; line-height: 1.6; margin-top: 1.5rem; }
+
+  @media (max-width: 768px) {
+    .bookings-title { font-size: 2rem; }
+    .booking-frame iframe { height: 820px; }
+  }
+</style>
